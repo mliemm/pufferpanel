@@ -1,0 +1,72 @@
+{
+  "ConditionHint": "Execute esta etapa somente se esta condição for atendida",
+  "mojangdl": {
+    "generic": "Baixar Minecraft",
+    "formatted": "Baixar Minecraft"
+  },
+  "writefile": {
+    "generic": "Escrever no arquivo",
+    "formatted": "Escrever no arquivo {target}"
+  },
+  "resolveforgeversion": {
+    "generic": "Resolver a versão do Minecraft Forge",
+    "formatted": "Resolver a versão do Minecraft Forge"
+  },
+  "download": {
+    "generic": "Baixar arquivo(s)",
+    "formatted": "Baixar {file} | Baixar {n} arquivos",
+    "files": "Arquivos"
+  },
+  "command": {
+    "generic": "Executar comando(s)",
+    "formatted": "Executar {command} | Executar {n} comandos",
+    "commands": "Comandos"
+  },
+  "alterfile": {
+    "generic": "Modificar um arquivo",
+    "formatted": "Modificar arquivo {target}",
+    "regex": "Tratar sequência de pesquisa como expressão regular",
+    "search": "Pesquisar",
+    "replace": "Substitua os fósforos por"
+  },
+  "move": {
+    "generic": "Mover ou renomear um arquivo",
+    "formatted": "Mover arquivo {source} para {target}",
+    "source": "Caminho de origem",
+    "target": "Caminho do alvo"
+  },
+  "mkdir": {
+    "generic": "Criar um diretório",
+    "formatted": "Criar diretório {target}"
+  },
+  "steamgamedl": {
+    "generic": "Instalar do Steam",
+    "formatted": "Instalar o aplicativo Steam ID {appId}",
+    "appId": "ID do aplicativo Steam"
+  },
+  "javadl": {
+    "generic": "Instalar Java",
+    "formatted": "Instalar Java {version}"
+  },
+  "forgedl": {
+    "generic": "Baixar Minecraft Forge",
+    "formatted": "Baixar Minecraft Forge"
+  },
+  "spongeforgedl": {
+    "generic": "Baixar Minecraft SpongeForge",
+    "formatted": "Baixar Minecraft SpongeForge",
+    "releaseType": "Tipo de liberação"
+  },
+  "fabricdl": {
+    "generic": "Baixar Minecraft Fabric",
+    "formatted": "Baixar Minecraft Fabric"
+  },
+  "curseforge": {
+    "generic": "Baixar do CurseForge",
+    "formatted": "Baixar do CurseForge"
+  },
+  "nodejsdl": {
+    "generic": "Instalar Node.js",
+    "formatted": "Instalar Node.js {version}"
+  }
+}

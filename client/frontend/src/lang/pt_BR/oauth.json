@@ -1,0 +1,13 @@
+{
+  "Credentials": "Credenciais do cliente OAuth2",
+  "ClientId": "ID do cliente",
+  "ClientSecret": "Segredo do cliente",
+  "NewClientWarning": "Anote o segredo do cliente. Após fechar esta caixa de diálogo, ele nunca mais será exibido. Perdê-lo ou esquecê-lo tornará este cliente completamente inutilizável.",
+  "Create": "Criar novo cliente OAuth2",
+  "UnnamedClient": "Cliente OAuth2 sem nome",
+  "Docs": "Encontre a documentação da API aqui",
+  "Clients": "Clientes OAuth2",
+  "Delete": "Excluir cliente OAuth2",
+  "ConfirmDelete": "Você realmente deseja excluir o cliente OAuth2 {name}? Você não poderá recriá-lo com as mesmas credenciais!",
+  "AccountDescription": "Os clientes OAuth2 listados aqui herdam todas as permissões de suas contas"
+}

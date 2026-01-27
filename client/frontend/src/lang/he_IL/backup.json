@@ -1,0 +1,16 @@
+{
+    "Backup": "גיבוי",
+    "Name": "שם",
+    "Create": "צור גיבוי",
+    "BackupStarted": "הגיבוי התחיל",
+    "BackupsHeader": "גיבויים זמינים",
+    "Restore": "שחזר",
+    "RestoreStarted": "השחזור התחיל",
+    "RestorePrompt": "שחזור מגיבוי",
+    "RestorePromptBody": "האם אתה רוצה לשחזר גיבוי זה?\nהשחזור ימחק את כל המידע הקיים אז עדיף מקודם לעשות גיבוי.",
+    "Download": "הורדה",
+    "Delete": "מחק",
+    "Deleted": "הגיבוי נמחק בהצלחה",
+    "DeletePrompt": "למחוק גיבוי לצמיתות",
+    "DeletePromptBody": "האם אתה בטוח שאתה רוצה למחוק את השרת לתמיד?"
+}

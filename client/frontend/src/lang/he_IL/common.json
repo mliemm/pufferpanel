@@ -1,0 +1,64 @@
+{
+  "Name": "שם",
+  "Language": "שפה",
+  "Online": "מקוון",
+  "Offline": "מחוץ לרשת",
+  "Installing": "התקנה",
+  "Unknown": "לא ידוע",
+  "Loading": "טוען...",
+  "Description": "תיאור",
+  "Save": "שמור",
+  "Cancel": "ביטול",
+  "Close": "סגור",
+  "Host": "מארח",
+  "Port": "פורט",
+  "Collapse": "צמצום",
+  "Expand": "הרחב",
+  "Copy": "העתקה ללוח",
+  "Copied": "הועתק ללוח",
+  "Back": "חזרה",
+  "Next": "המשך",
+  "Details": "פרטים",
+  "ErrorDetails": "פרטי השגיאה",
+  "HelpTranslate": "סייעו לנו לתרגם את PufferPanel",
+  "Protocol": "פרוטוקול",
+  "Add": "הוספה",
+  "Apply": "החל",
+  "Confirm": "אישור",
+  "Condition": "תנאי",
+  "Discard": "למחוק",
+  "ConfirmLeave": "יש לך שינויים לא שמורים, האם אתה רוצה למחוק את השינויים האלו ולעזוב את העמוד הזה?",
+  "theme": {
+    "Theme": "ערכת נושא",
+    "Mode": "מצב",
+    "mode": {
+      "Light": "בהיר",
+      "Dark": "כהה",
+      "DarkHighContrast": "כהה (ניגודיות גבוהה)",
+      "Auto": "אוטומטי"
+    },
+    "BaseColor": "צבע בסיס",
+    "ServerTypeDisplay": "Server Type Display",
+    "serverTypeDisplay": {
+      "Icon": "סמל",
+      "None": "כלום"
+    },
+    "ListType": "סוג רשימה",
+    "listType": {
+      "Grid": "רשת",
+      "List": "רשימה"
+    },
+    "FontSize": "גודל גופן",
+    "fontSize": {
+      "Default": "ברירת מחדל"
+    },
+    "FontFace": "Font Face",
+    "fontFace": {
+      "Default": "ברירת מחדל",
+      "A11y": "נגישות מותאמת"
+    }
+  },
+  "NoResults": "אין תוצאות",
+  "Yes": "כן",
+  "No": "לא"
+}

@@ -1,0 +1,149 @@
+@use '../mixins' as *;
+
+.button {
+  border: none;
+  width: 100%;
+  border-radius: var(--border-radius);
+  font-family: var(--standard-font);
+  font-size: 1.125rem;
+  height: 3rem;
+  margin: 12px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 26px;
+  cursor: pointer;
+  touch-action: manipulation;
+  text-align: center;
+  white-space: nowrap;
+  transition: all 0.1s ease-in-out;
+  &:not(.icon) .icon::before {
+    font-size: 1.5em;
+    padding: 0 0.25rem;
+  }
+}
+
+#toasts .toast .button.toast, .alert .button {
+  width: unset;
+  margin: 0 0 0 1em;
+  padding: 0 1em;
+}
+
+html[dir="rtl"] #toasts .toast .button.toast, html[dir="rtl"] .alert .button {
+  margin: 0 1em 0 0;
+}
+
+.button.neutral {
+  background-color: var(--backdrop);
+  color: var(--text);
+  .icon::before {
+    color: var(--text);
+  }
+}
+
+.button.primary {
+  background-color: var(--primary);
+  color: var(--text-primary);
+  .icon::before {
+    color: var(--text-primary);
+  }
+}
+
+.button.primary:hover {
+  filter: brightness(0.9);
+}
+
+@include high-contrast-mode {
+  .button.primary {
+    background-color: var(--background);
+    border: 3px solid var(--primary);
+    color: var(--primary);
+    font-weight: bold;
+    .icon::before {
+      color: var(--primary);
+    }
+    &:hover {
+      text-decoration: underline dashed;
+    }
+  }
+}
+
+.button.error {
+  background-color: var(--error);
+  color: var(--text-primary);
+  .icon::before {
+    color: var(--text-primary);
+  }
+}
+
+.button.error:hover {
+  filter: brightness(0.9);
+}
+
+@include high-contrast-mode {
+  .button.error {
+    background-color: var(--background);
+    border: 3px solid var(--error);
+    color: var(--error);
+    font-weight: bold;
+    .icon::before {
+      color: var(--error);
+    }
+    &:hover {
+      text-decoration: underline dashed;
+    }
+  }
+}
+
+.button.text {
+  background-color: transparent;
+}
+
+.button.text:hover {
+  background-color: var(--primary-hover);
+}
+
+@include high-contrast-mode {
+  .button.text:hover {
+    background-color: unset;
+    text-decoration: underline dashed;
+  }
+}
+
+.button.disabled:not(.icon) {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: var(--text-disabled);
+  box-shadow: none;
+  .icon::before {
+    color: var(--text-disabled);
+  }
+}
+
+@include high-contrast-mode {
+  .button.disabled:not(.icon) {
+    border: 3px solid var(--text-disabled);
+  }
+}
+
+.button.icon {
+  min-width: 3rem;
+  width: 3rem;
+  padding: 9px;
+  margin: 0;
+  border-radius: 50%;
+  background-color: transparent;
+  font-size: 1.5em;
+}
+
+.button.icon:not(.disabled):hover {
+  background-color: var(--primary-hover);
+}
+
+.button.icon.disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.button * {
+  color: inherit;
+}
